@@ -463,7 +463,7 @@ section[data-theme="alt"] .service:not(:last-child) { border-bottom: 1px solid #
   color: transparent;
   -webkit-text-stroke: 1px var(--gold);
   line-height: 1;
-  z-index: -1;
+  z-index: 1;
   user-select: none;
 }
 
